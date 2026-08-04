@@ -1,59 +1,22 @@
-// =======================
-// Question 1
-// =======================
+// ==============================
+// Create an Array
+// ==============================
 
-let age = 20;
-let hasCNIC = true;
+let fruits = ["Apple", "Banana", "Mango", "Orange"];
 
-if (age >= 18 || age === 20) {
-    console.log("Yeah, you are adult!");
+console.log("Original Array:", fruits);
 
-    if (hasCNIC === true) {
-        console.log("Do you have CNIC, you are eligible to vote");
-    }
-}
+// ==============================
+// Update an Array Element
+// ==============================
 
+fruits[1] = "Grapes";
 
-// =======================
-// Question 2
-// =======================
+console.log("Updated Array:", fruits);
 
-let username = "Arman";
-let password = "12345";
+// ==============================
+// Show a Specific Value
+// ==============================
 
-if (username.toLowerCase() === "arman") {
-    console.log("Username: arman");
-
-    if (password === "12345") {
-        console.log("Password: 12345");
-    }
-}
-
-
-// =======================
-// Question 3
-// =======================
-
-let isLoggedIn = true;
-let isAdmin = false;
-
-if (isLoggedIn === true) {
-    if (isAdmin === true) {
-        console.log("Admin Panel Open");
-    }
-}
-
-
-// =======================
-// Question 4
-// =======================
-
-let marks = 90;
-let interview = true;
-
-if (marks >= 80) {
-    if (interview === true) {
-        console.log("Congratulations!");
-        console.log("Admission Confirmed.");
-    }
-}
+console.log("First Fruit:", fruits[0]);
+console.log("Third Fruit:", fruits[2]);
