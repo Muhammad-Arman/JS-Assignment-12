@@ -1,94 +1,107 @@
-// ==========================
-// Array Methods Assignment
-// Name: Muhammad Arman
-// ==========================
+// ===============================
+// Q1: Check if "Usman" exists
+// ===============================
+
+let students1 = ["Ali", "Hassan", "Usman", "Bilal"];
+
+let found1 = false;
+
+for (let i = 0; i < students1.length; i++) {
+    if (students1[i] === "Usman") {
+        found1 = true;
+        break;
+    }
+}
+
+if (found1) {
+    console.log("Usman is found.");
+} else {
+    console.log("Usman is not found.");
+}
 
 
-// ==========================
-// 1. PUSH METHOD
-// ==========================
+// ===============================
+// Q2: Search for 40
+// ===============================
 
-// Example 1
-let fruits = ["Apple", "Banana"];
-fruits.push("Mango");
-console.log("Push Example 1:", fruits);
+let numbers2 = [10, 20, 30, 40, 50, 60];
 
-// Example 2
-let numbers = [10, 20];
-numbers.push(30, 40);
-console.log("Push Example 2:", numbers);
+let found2 = false;
 
+for (let i = 0; i < numbers2.length; i++) {
+    if (numbers2[i] === 40) {
+        found2 = true;
+        break;
+    }
+}
 
-// ==========================
-// 2. POP METHOD
-// ==========================
-
-// Example 1
-let colors = ["Red", "Green", "Blue"];
-colors.pop();
-console.log("Pop Example 1:", colors);
-
-// Example 2
-let cities = ["Karachi", "Lahore", "Islamabad"];
-cities.pop();
-console.log("Pop Example 2:", cities);
+console.log(found2);
 
 
-// ==========================
-// 3. UNSHIFT METHOD
-// ==========================
+// ===============================
+// Q3: Positive or Negative
+// ===============================
 
-// Example 1
-let animals = ["Cat", "Dog"];
-animals.unshift("Lion");
-console.log("Unshift Example 1:", animals);
+let numbers3 = [10, -5, 20, -8, 30, -2, 40];
 
-// Example 2
-let days = ["Tuesday", "Wednesday"];
-days.unshift("Monday");
-console.log("Unshift Example 2:", days);
-
-
-// ==========================
-// 4. SHIFT METHOD
-// ==========================
-
-// Example 1
-let months = ["January", "February", "March"];
-months.shift();
-console.log("Shift Example 1:", months);
-
-// Example 2
-let bikes = ["Honda", "Yamaha", "Suzuki"];
-bikes.shift();
-console.log("Shift Example 2:", bikes);
+for (let i = 0; i < numbers3.length; i++) {
+    if (numbers3[i] > 0) {
+        console.log("Positive: " + numbers3[i]);
+    } else {
+        console.log("Negative: " + numbers3[i]);
+    }
+}
 
 
-// ==========================
-// 5. SPLICE METHOD
-// ==========================
+// ===============================
+// Q4: Pass or Fail
+// ===============================
 
-// Example 1
-let subjects = ["Math", "English", "Science"];
-subjects.splice(1, 1, "Computer");
-console.log("Splice Example 1:", subjects);
+let marks = [85, 45, 72, 30, 90, 55];
 
-// Example 2
-let cars = ["BMW", "Audi", "Toyota"];
-cars.splice(2, 0, "Honda");
-console.log("Splice Example 2:", cars);
+for (let i = 0; i < marks.length; i++) {
+    if (marks[i] >= 50) {
+        console.log(marks[i] + " - Pass");
+    } else {
+        console.log(marks[i] + " - Fail");
+    }
+}
 
 
-// ==========================
-// 6. SLICE METHOD
-// ==========================
+// ===============================
+// Q5: Reverse Loop
+// ===============================
 
-// Example 1
-let flowers = ["Rose", "Lily", "Tulip", "Sunflower"];
-let flowerResult = flowers.slice(1, 3);
-console.log("Slice Example 1:", flowerResult);
+for (let i = 10; i >= 1; i--) {
+    console.log(i);
+}
 
-// Example 2
-let programming = ["HTML", "CSS", "JavaScript", "React"];
-let progResult = programming.slice(0, 2);
-console.log("Slice Example 2:", progResult);
+
+// ===============================
+// Q6: Nested For Loops
+// ===============================
+
+for (let i = 3; i <= 5; i++) {
+    for (let j = 1; j <= 3; j++) {
+        console.log(i + " " + j);
+    }
+
+    console.log("");
+}
+
+
+// ===============================
+// Q7: Students with Subjects
+// ===============================
+
+let students7 = ["Naeem", "Hassan", "Ahmed"];
+
+let subjects = ["HTML", "CSS", "JavaScript"];
+
+for (let i = 0; i < students7.length; i++) {
+    for (let j = 0; j < subjects.length; j++) {
+        console.log(students7[i] + " - " + subjects[j]);
+    }
+
+    console.log("");
+}
