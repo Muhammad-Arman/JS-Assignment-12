@@ -1,29 +1,48 @@
-// 1. Find the position of "Hassan"
-let name = "Muhammad Hassan";
-console.log(name.indexOf("Hassan"));
+// Question 1
+let number1 = 12.6;
+console.log("Q1:", Math.round(number1));
 
 
-// 2. Print the character at index 2
-let city = "Karachi";
-console.log(city[2]);
+// Question 2
+let number2 = 8.9;
+console.log("Q2:", Math.floor(number2));
 
 
-// 3. Find the length
-let text = "To be or not to be.";
-console.log(text.length);
+// Question 3
+let number3 = 5.2;
+console.log("Q3:", Math.ceil(number3));
 
 
-// 4. Replace "CSS" with "JavaScript"
-let message = "I love CSS";
-console.log(message.replace("CSS", "JavaScript"));
+// Question 4
+let number4 = 7.6;
+
+console.log("Q4 Math.round:", Math.round(number4));
+console.log("Q4 Math.floor:", Math.floor(number4));
+console.log("Q4 Math.ceil:", Math.ceil(number4));
 
 
-// 5. Find the position of "easy"
-let textEasy = "JavaScript is easy";
-console.log(textEasy.indexOf("easy"));
+// Question 5
+let randomNumber = Math.random();
+console.log("Q5:", randomNumber);
 
 
-// 6. Replace "HTML" with "JavaScript"
-let sentence = "I am learning HTML";
-let newSentence = sentence.replace("HTML", "JavaScript");
-console.log(newSentence);
+// Question 6
+let random1To10 = Math.floor(Math.random() * 10) + 1;
+console.log("Q6:", random1To10);
+
+
+// Question 7
+let diceNumber = Math.floor(Math.random() * 6) + 1;
+console.log("Q7 Dice:", diceNumber);
+
+
+// Question 8
+let random1To100 = Math.floor(Math.random() * 100) + 1;
+
+console.log("Q8 Number:", random1To100);
+
+if (random1To100 > 50) {
+    console.log("Number is greater than 50");
+} else {
+    console.log("Number is 50 or less");
+}
